@@ -1,5 +1,7 @@
 <div align="center"><h1>🎮 PYTHON CONTROL-FLOW ARCADE</h1><h3>THREE MINI PROGRAMS · ONE NOTEBOOK</h3><img src="https://img.shields.io/badge/CHALLENGES-03-7C4DFF?style=for-the-badge"/></div>
 
+[**Read the one-page project report (PDF)**](docs/Project_Report.pdf)
+
 ## Select a game
 | ARCADE CABINET | HOW TO PLAY | CONCEPTS |
 |---|---|---|
